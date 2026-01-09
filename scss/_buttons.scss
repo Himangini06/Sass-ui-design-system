@@ -1,0 +1,16 @@
+@use 'mixins';
+@use 'variables';
+
+.btn {
+  &-primary {
+    @include mixins.button-base(variables.$primary);
+  }
+
+  &-secondary {
+    @include mixins.button-base(variables.$secondary);
+  }
+
+  &-danger {
+    @include mixins.button-base(variables.$danger);
+  }
+}

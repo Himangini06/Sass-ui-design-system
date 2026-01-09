@@ -1,0 +1,27 @@
+@use 'variables';
+
+.form-group {
+  margin-bottom: variables.$spacing;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: variables.$radius;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+  outline: none;
+
+  &:focus {
+    border-color: variables.$primary;
+    box-shadow: 0 0 0 2px lighten(variables.$primary, 40%);
+  }
+}

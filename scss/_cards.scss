@@ -1,0 +1,29 @@
+@use 'variables';
+
+// placeholder selector (not output directly)
+%card-base {
+  background-color: #ffd8d8;
+  border: 2px solid variables.$danger;
+  border-radius: variables.$radius;
+  padding: variables.$spacing;
+  box-shadow: 0 10px 20px rgba(66, 43, 43, 0.6);
+  text-align: center;
+  display: inline-block;
+  margin-left: 30px;
+}
+
+.card {
+  @extend %card-base;
+
+  
+
+  &-title {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+
+  &-text {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+  }
+}
